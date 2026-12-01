@@ -5,9 +5,9 @@
 #'
 #' @param filename Name of the file to download.
 #' @param path The destination path of the file to download. 
-#' The default value is here::here("data", "wildfinder")
+#' The default value is here::here("data", "wildfinder").
 #'
-#' @return Nothing.
+#' @return No return value.
 #'
 #' @examples
 #' dl_wildfinder_data("wildfinder-mammals_list.csv")
