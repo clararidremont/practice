@@ -15,3 +15,9 @@ devtools::load_all()
 
 ## Download raw data ----
 source(here::here("analyses", "download-data.R"))
+
+## Extract data on Ursidae ----
+source(here::here("analyses", "ursidae-data.R"))
+
+## Count ecoregions per species of Ursidae ----
+source(here::here("analyses", "ecoregions-per-species.R"))

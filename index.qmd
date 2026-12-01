@@ -1,0 +1,27 @@
+---
+title: "Répartititon des Ursidés au sein des écorégions"
+subtitle: "Dans combien d’écorégions différentes retrouve-t-on chaque espèce d’Ursidés ?"
+execute:
+  echo: false
+  eval: true
+  warning: false
+  error: true
+---
+
+```{r}
+#| label: tbl-ursidae
+#| tbl-cap: "Ursidae Data"
+knitr::kable(ursidae_data)
+```
+
+```{r}
+#| label: fig-ursidae
+#| fig-cap: "Number of ecoregions in which each species is found"
+#| warning: false
+distrib_sp_ursidae |>
+  ggplot(aes(y = ecoregion)) +
+  geom_bar(aes(color = species))
+```
+
+## Conversion d'un .qmd en un .md ----
+quarto::quarto_render("index.html")
